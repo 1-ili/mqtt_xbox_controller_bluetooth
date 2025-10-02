@@ -24,7 +24,7 @@ def find_controller(device_name):
             return device
     return None
 
-def on_connect(client, userdata, flags, rc):
+def on_connect(client, userdata, flags, rc, properties=None):
     if rc == 0:
         print("Successfully connected to MQTT broker.")
     else:
